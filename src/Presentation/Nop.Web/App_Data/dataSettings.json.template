@@ -1,0 +1,8 @@
+{
+  "DataConnectionString": "",
+  "DataProvider": "sqlserver",
+  "SQLCommandTimeout": null,
+  "WithNoLock": false,
+  "Collation": "",
+  "CharacterSet": ""
+}
