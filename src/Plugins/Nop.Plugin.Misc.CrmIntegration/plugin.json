@@ -1,0 +1,11 @@
+{
+  "Group": "Misc",
+  "FriendlyName": "CRM Integration",
+  "SystemName": "Misc.CrmIntegration",
+  "Version": "4.90.1",
+  "SupportedVersions": [ "4.90" ],
+  "Author": "TechLabs",
+  "DisplayOrder": 1,
+  "FileName": "Nop.Plugin.Misc.CrmIntegration.dll",
+  "Description": "Integrates nopCommerce with Microsoft Dataverse (Dynamics 365 CRM) on customer registration and exposes a secured Customer REST API"
+}

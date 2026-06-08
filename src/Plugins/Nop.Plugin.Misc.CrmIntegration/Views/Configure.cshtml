@@ -1,0 +1,73 @@
+@model ConfigurationModel
+
+@{
+    Layout = "_ConfigurePlugin";
+}
+
+<form asp-controller="CrmIntegrationAdmin" asp-action="Configure" method="post">
+    <nop-cards>
+        <nop-card asp-name="crm-integration-general" asp-icon="fas fa-plug" asp-title="@T("Plugins.Misc.CrmIntegration.Configuration")" asp-hide-block-attribute-name="crm-integration-general" asp-hide="false" asp-advanced="false">
+            <div class="card-body">
+                <div class="card card-default">
+                    <div class="card-body">
+                        <div class="form-group row">
+                            <div class="col-md-3">
+                                <nop-label asp-for="EnvironmentUrl" />
+                            </div>
+                            <div class="col-md-9">
+                                <nop-editor asp-for="EnvironmentUrl" asp-required="true" />
+                                <span asp-validation-for="EnvironmentUrl"></span>
+                            </div>
+                        </div>
+                        <div class="form-group row">
+                            <div class="col-md-3">
+                                <nop-label asp-for="TenantId" />
+                            </div>
+                            <div class="col-md-9">
+                                <nop-editor asp-for="TenantId" asp-required="true" />
+                                <span asp-validation-for="TenantId"></span>
+                            </div>
+                        </div>
+                        <div class="form-group row">
+                            <div class="col-md-3">
+                                <nop-label asp-for="ClientId" />
+                            </div>
+                            <div class="col-md-9">
+                                <nop-editor asp-for="ClientId" asp-required="true" />
+                                <span asp-validation-for="ClientId"></span>
+                            </div>
+                        </div>
+                        <div class="form-group row">
+                            <div class="col-md-3">
+                                <nop-label asp-for="ClientSecret" />
+                            </div>
+                            <div class="col-md-9">
+                                <nop-editor asp-for="ClientSecret" asp-required="true" html-attributes="@(new { type = "password" })" />
+                                <span asp-validation-for="ClientSecret"></span>
+                            </div>
+                        </div>
+                        <div class="form-group row">
+                            <div class="col-md-3">
+                                <nop-label asp-for="ApiKey" />
+                            </div>
+                            <div class="col-md-9">
+                                <nop-editor asp-for="ApiKey" asp-required="true" />
+                                <span asp-validation-for="ApiKey"></span>
+                            </div>
+                        </div>
+                        <div class="form-group row">
+                            <div class="col-md-9 offset-md-3">
+                                <button type="submit" name="save" class="btn btn-primary">
+                                    @T("Admin.Common.Save")
+                                </button>
+                                <button type="submit" name="test-connection" class="btn btn-info">
+                                    @T("Plugins.Misc.CrmIntegration.TestConnection")
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nop-card>
+    </nop-cards>
+</form>
